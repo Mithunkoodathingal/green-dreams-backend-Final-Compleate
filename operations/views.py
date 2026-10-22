@@ -1,5 +1,6 @@
 import csv
 import io
+from uuid import UUID
 from datetime import datetime, time
 
 from django.contrib.auth import get_user_model
@@ -254,21 +255,49 @@ class RouteView(APIView):
         if "detail" in data:
             route.detail = services.text(data, "detail", required=False)
         if "status" in data:
+            if data["status"] not in ("Active", "Inactive"):
+                raise ValidationError({"status": "Select Active or Inactive."})
             route.is_active = data["status"] == "Active"
         if "agentId" in data:
             aid = data["agentId"]
-            route.agent = User.objects.filter(id=aid, role=Role.AGENT).first() if aid else None
+            if aid:
+                try:
+                    aid = UUID(str(aid))
+                except (ValueError, TypeError, AttributeError):
+                    raise ValidationError({"agentId": "Select an active collection agent."})
+            route.agent = User.objects.filter(id=aid, role=Role.AGENT, is_active=True).first() if aid else None
             if aid and not route.agent:
-                raise ValidationError({"agentId": "Select a collection agent."})
+                raise ValidationError({"agentId": "Select an active collection agent."})
         if Route.objects.filter(name__iexact=route.name).exclude(pk=route.pk).exists():
             raise ValidationError({"name": "A route with this name already exists."})
+        def uuid_list(field):
+            ids = data.get(field)
+            if not isinstance(ids, list) or not ids:
+                raise ValidationError({field: "Select one or more records."})
+            try:
+                return {UUID(str(value)) for value in ids}
+            except (ValueError, TypeError, AttributeError):
+                raise ValidationError({field: "Select valid records."})
+
         with transaction.atomic():
+            wards = list(route.wards.all()) if route.pk and partial else []
+            if not partial or "wardIds" in data:
+                ids = uuid_list("wardIds")
+                wards = list(Ward.objects.filter(id__in=ids, is_active=True, panchayath__is_active=True))
+                if len(wards) != len(ids):
+                    raise ValidationError({"wardIds": "Select active wards in active Panchayaths."})
+            if "panchayathIds" in data:
+                pids = uuid_list("panchayathIds")
+                if pids != {w.panchayath_id for w in wards}:
+                    raise ValidationError({"wardIds": "Every ward must belong to a selected Panchayath; select a ward in each Panchayath."})
+            if partial:
+                customers = route.customers.filter(status="Active")
+                if not route.is_active and customers.exists():
+                    raise ValidationError({"status": "Reassign active customers before deactivating this route."})
+                if customers.exclude(ward_id__in=[w.id for w in wards]).exists():
+                    raise ValidationError({"wardIds": "Reassign active customers before removing their wards."})
             route.save()
             if not partial or "wardIds" in data:
-                ids = data.get("wardIds") or []
-                wards = list(Ward.objects.filter(id__in=ids, is_active=True))
-                if len(wards) != len(set(ids)) or not wards:
-                    raise ValidationError({"wardIds": "Select one or more active wards."})
                 route.wards.set(wards)
             AuditLog.record(self.request.user, f"Saved route {route.name}")
         return route
