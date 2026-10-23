@@ -63,9 +63,9 @@ class Route(MasterBase):
 
 
 class Settings(models.Model):
-    """Singleton company configuration (row id=1). Must be configured by a Super Admin before collections."""
-    cgst = models.DecimalField(max_digits=5, decimal_places=2, default=Decimal("9"), validators=[MinValueValidator(0), MaxValueValidator(50)])
-    sgst = models.DecimalField(max_digits=5, decimal_places=2, default=Decimal("9"), validators=[MinValueValidator(0), MaxValueValidator(50)])
+    """One explicitly configured company record; reads never create defaults."""
+    cgst = models.DecimalField(max_digits=5, decimal_places=2, validators=[MinValueValidator(0), MaxValueValidator(50)])
+    sgst = models.DecimalField(max_digits=5, decimal_places=2, validators=[MinValueValidator(0), MaxValueValidator(50)])
     rate = models.DecimalField(max_digits=10, decimal_places=2, null=True, blank=True, help_text="Default taxable rate per kg")
     distance = models.PositiveIntegerField(default=100, help_text="Allowed GPS distance in metres (used once photo/GPS verification is enabled)")
 
@@ -74,8 +74,14 @@ class Settings(models.Model):
 
     @classmethod
     def load(cls):
-        obj, _ = cls.objects.get_or_create(pk=1)
-        return obj
+        from rest_framework.exceptions import ValidationError
+
+        rows = list(cls.objects.order_by("pk")[:2])
+        if not rows:
+            raise ValidationError({"settings": "Company tax settings are missing. A Super Admin must configure CGST and SGST in Django admin before collections."})
+        if len(rows) != 1:
+            raise ValidationError({"settings": "Multiple company settings records exist. A Super Admin must retain the intended record in Django admin before collections."})
+        return rows[0]
 
 
 class Customer(models.Model):

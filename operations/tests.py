@@ -23,7 +23,7 @@ class Base(TestCase):
         self.r2 = Route.objects.create(name="R2", agent=self.a2); self.r2.wards.set([self.w2])
         Category.objects.create(name="Baby Diapers"); Brand.objects.create(name="Others")
         Rate.objects.create(name="Residential", value=Decimal("45"))
-        s = Settings.load(); s.cgst = s.sgst = Decimal("9"); s.save()
+        Settings.objects.create(cgst=Decimal("9"), sgst=Decimal("9"))
 
     def user(self, email, role, **kw):
         return User.objects.create_user(username=email, email=email, password="Str0ng-pass!", role=role, full_name=email.split("@")[0], **kw)

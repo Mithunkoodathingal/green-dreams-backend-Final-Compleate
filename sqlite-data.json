@@ -1,0 +1,2517 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-10-22T19:21:52.461Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "3837a6bc-3257-426a-ae16-508a3382897e",
+    "object_repr": "Pranav Das (Manager)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-10-22T19:23:29.704Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 7,
+    "object_id": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "object_repr": "Test Panchayath - 1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-10-22T19:24:03.414Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+    "object_repr": "Test Panchayath - 1 · Ward 01",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-10-22T19:24:45.726Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "7d2e2385-618c-4481-9c42-945e102bc35e",
+    "object_repr": "Test Panchayath - 1 · Ward 02",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-10-22T19:25:08.553Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "130d0afa-2ea2-4137-8fb0-b2360b7c5d38",
+    "object_repr": "Test Panchayath - 1 · Ward 03",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-10-22T19:25:42.697Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 7,
+    "object_id": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "object_repr": "Test Panchayath - 2",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-10-22T19:25:58.596Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 7,
+    "object_id": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "object_repr": "Test Panchayath - 2",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Code\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-10-22T19:26:31.852Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "cbac6e9e-e567-4629-b353-3cde88a28c91",
+    "object_repr": "Test Panchayath - 2 · Ward 04",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-10-22T19:27:11.918Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "object_repr": "Test Panchayath - 1 · Ward 06",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-10-22T19:29:28.239Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 11,
+    "object_id": "a0f72478-cd8a-4d0a-968f-6be145067c3a",
+    "object_repr": "Baby Diapers",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-10-22T19:29:59.829Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 11,
+    "object_id": "cd4278d2-fa0d-4bba-b408-c64f58e1de53",
+    "object_repr": "Adult Diapers",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-10-22T19:30:21.405Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 11,
+    "object_id": "605a25db-68a8-4dfc-93c8-49c279ac3f9e",
+    "object_repr": "Sanitary Pads",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-10-22T19:30:45.761Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 11,
+    "object_id": "2b2d7dcd-589d-454a-baed-c84683c844c5",
+    "object_repr": "Urine Bags",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-10-22T19:31:11.971Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 11,
+    "object_id": "8452c965-c3ee-4c4f-b008-df7d3965d97f",
+    "object_repr": "Dialysis Bags",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-10-22T19:31:37.271Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 11,
+    "object_id": "f78ab82b-51ec-4043-a4e4-31f37ff10091",
+    "object_repr": "Dialysis Tubes",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-10-22T19:32:16.559Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "45c17b7d-c651-49c3-ae63-6e5a5fb89585",
+    "object_repr": "Pampers",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-10-22T19:32:36.670Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "9a17d6e7-3c14-4480-a38c-edca09c2349c",
+    "object_repr": "Huggies",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-10-22T19:32:59.536Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "db68345e-1795-494d-ab8b-0988cfd960d1",
+    "object_repr": "MamyPoko",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-10-22T19:33:25.158Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "e7b8096f-e5ff-41e6-b12c-5ece44f07e23",
+    "object_repr": "LuvLap",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-10-22T19:33:57.691Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "b566fda2-6d05-4abb-b37e-5535ca5572b6",
+    "object_repr": "Teddy",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-10-22T19:34:20.490Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "50df7929-50dd-4228-a4f3-f3dab51b298d",
+    "object_repr": "Others",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-10-22T19:34:41.291Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 10,
+    "object_id": "f2673571-68e3-401d-8f9d-cebf2a85894c",
+    "object_repr": "Walter",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-10-22T19:35:42.642Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 13,
+    "object_id": "00611e93-df0f-4214-ba5a-ee293ab7780c",
+    "object_repr": "Diaper Waste Per KG Rate",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-10-22T19:37:51.224Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 20,
+    "object_id": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "object_repr": "Test Route - 1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-10-22T19:39:22.697Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "object_repr": "Ravi Kumar (Collection Agent)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-10-22T19:44:13.007Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "object_repr": "Ravi Kumar (Collection Agent)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"User permissions\", \"Mobile\", \"Detail\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-10-22T19:45:55.594Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "object_repr": "Suresh Dev (Collection Agent)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-10-22T19:47:29.651Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "object_repr": "Suresh Dev (Collection Agent)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"User permissions\", \"Mobile\", \"Detail\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-10-22T19:49:16.469Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 20,
+    "object_id": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+    "object_repr": "Test Route - 3",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-10-22T19:50:02.990Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 20,
+    "object_id": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+    "object_repr": "Test Route - 3",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-10-22T21:21:44.850Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "3837a6bc-3257-426a-ae16-508a3382897e",
+    "object_repr": "Pranav Das (Manager)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"First name\", \"Last name\", \"User permissions\", \"Panchayath\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-10-22T21:24:52.107Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "object_repr": "Ravi Kumar (Collection Agent)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-10-22T21:27:36.829Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "f5057d17-baa7-4c29-bde9-8233a0c39427",
+    "object_repr": "Rajeesh Kozhi (Manager)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2026-10-22T21:28:13.732Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "f5057d17-baa7-4c29-bde9-8233a0c39427",
+    "object_repr": "Rajeesh Kozhi (Manager)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"First name\", \"Last name\", \"Detail\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2026-10-22T21:28:54.197Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "object_repr": "Suresh Dev (Collection Agent)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Email\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2026-10-22T21:29:47.706Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "object_repr": "Ravi Kumar (Collection Agent)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Email\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2026-10-22T23:40:32.504Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 6,
+    "object_id": "3837a6bc-3257-426a-ae16-508a3382897e",
+    "object_repr": "Pranav Das (Manager)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"User permissions\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2026-10-23T00:26:46.774Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "2",
+    "object_repr": "Settings object (2)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2026-10-23T00:30:45.214Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2026-10-23T00:32:13.148Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 13,
+    "object_id": "00611e93-df0f-4214-ba5a-ee293ab7780c",
+    "object_repr": "Diaper Waste Per KG Rate",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2026-10-23T00:33:48.968Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 13,
+    "object_id": "6b513a30-0a20-48f8-9f94-ee9c6593ae5b",
+    "object_repr": "Diaper Waste Rate Per KG",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2026-10-23T00:34:39.000Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 13,
+    "object_id": "26a46870-9020-4c17-a418-26c158b7f974",
+    "object_repr": "Dialysis Waste Rate Per KG",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2026-10-23T00:34:55.750Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2026-10-23T00:36:37.731Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "3",
+    "object_repr": "Settings object (3)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2026-10-23T00:37:02.583Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2026-10-23T00:59:52.749Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "2",
+    "object_repr": "Settings object (2)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2026-10-23T00:59:52.750Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2026-10-23T01:00:04.213Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "3",
+    "object_repr": "Settings object (3)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2026-10-23T01:00:20.392Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "4",
+    "object_repr": "Settings object (4)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2026-10-23T01:04:19.771Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2026-10-23T01:07:13.538Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2026-10-23T01:08:45.699Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 13,
+    "object_id": "26a46870-9020-4c17-a418-26c158b7f974",
+    "object_repr": "Dialysis Waste Rate Per KG",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2026-10-23T01:28:39.042Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "Settings object (1)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2026-10-23T01:32:40.514Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "4",
+    "object_repr": "Settings object (4)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2026-10-23T01:32:52.268Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "5",
+    "object_repr": "Settings object (5)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2026-10-23T01:34:41.743Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 15,
+    "object_id": "5",
+    "object_repr": "Settings object (5)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Cgst\", \"Sgst\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2026-10-23T01:49:44.661Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "object_repr": "Test Panchayath - 1 · Ward 06",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Location name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2026-10-23T01:49:55.672Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "object_repr": "Test Panchayath - 1 · Ward 07",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Number\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2026-10-23T01:52:46.654Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 8,
+    "object_id": "8c980c25-e9d1-4b30-b5eb-e1633df95a84",
+    "object_repr": "Test Panchayath - 2 · Ward 09",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2026-10-23T03:11:28.471Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 18,
+    "object_id": "GD-1005",
+    "object_repr": "GD-1005 Ramu",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2026-10-23T03:11:28.471Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 18,
+    "object_id": "GD-1007",
+    "object_repr": "GD-1007 Ramu",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2026-10-23T03:11:28.471Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 18,
+    "object_id": "GD-1008",
+    "object_repr": "GD-1008 Ramu",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2026-10-23T03:11:28.471Z",
+    "user": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+    "content_type": 18,
+    "object_id": "GD-1009",
+    "object_repr": "GD-1009 Ragu",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "2gv41wy54st2ineisd32tuq5b5n7f80d",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGltmvf5R0nOGaLNrkwBKpHwqxN1JpBTQvpl5b9XQunTNOpep6UVdFNhiAbxothE1luI1VV81sXC2CJRiVaffrCV-lmFv5UHDfTQ8DsvUt2ZXzEFncxulvK6H-3fQ0dxttQVBCpVdgohEGG0E4LZSdgHBb2vEUN2ZUsDgW8pVEiSXMOZUGUV9vgYjQJQ:1xK5gY:fF3mapQPVH3IAN5HsKEx72vXCgW13TvsstvHzRBONZg",
+    "expire_date": "2026-10-23T04:11:14.062Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "779dsozaufdw5qq5grdtnk80p4t7hfju",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGltmvf5R0nOGaLNrkwBKpHwqxN1JpBTQvpl5b9XQunTNOpep6UVdFNhiAbxothE1luI1VV81sXC2CJRiVaffrCV-lmFv5UHDfTQ8DsvUt2ZXzEFncxulvK6H-3fQ0dxttQVBCpVdgohEGG0E4LZSdgHBb2vEUN2ZUsDgW8pVEiSXMOZUGUV9vgYjQJQ:1xK0HM:yf6p4KpfvKcLhBej5YVowkDABkAUVLQShtJs7FpNrwM",
+    "expire_date": "2026-10-22T22:24:52.796Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7umwd1118q711u1s8ae5zufzgkmwu07u",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGltmvf5R0nOGaLNrkwBKpHwqxN1JpBTQvpl5b9XQunTNOpep6UVdFNhiAbxothE1luI1VV81sXC2CJRiVaffrCV-lmFv5UHDfTQ8DsvUt2ZXzEFncxulvK6H-3fQ0dxttQVBCpVdgohEGG0E4LZSdgHBb2vEUN2ZUsDgW8pVEiSXMOZUGUV9vgYjQJQ:1xK4im:z8yZYRS-qufH2Hl2UP_xvpOkAhsFei6CgLyIpeuj5Qo",
+    "expire_date": "2026-10-23T03:09:28.495Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "g6igh1ppkt4nwz8psf07k85bo64jdjab",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGltmvf5R0nOGaLNrkwBKpHwqxN1JpBTQvpl5b9XQunTNOpep6UVdFNhiAbxothE1luI1VV81sXC2CJRiVaffrCV-lmFv5UHDfTQ8DsvUt2ZXzEFncxulvK6H-3fQ0dxttQVBCpVdgohEGG0E4LZSdgHBb2vEUN2ZUsDgW8pVEiSXMOZUGUV9vgYjQJQ:1xJyIL:DcXp_6RxW0V8QzLqXNhBhXsT1fkJKcLNYY5OnJqFbAQ",
+    "expire_date": "2026-10-22T20:17:45.273Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "v69fxers1dx0oc7r96cwwx2tomalic6c",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGltmvf5R0nOGaLNrkwBKpHwqxN1JpBTQvpl5b9XQunTNOpep6UVdFNhiAbxothE1luI1VV81sXC2CJRiVaffrCV-lmFv5UHDfTQ8DsvUt2ZXzEFncxulvK6H-3fQ0dxttQVBCpVdgohEGG0E4LZSdgHBb2vEUN2ZUsDgW8pVEiSXMOZUGUV9vgYjQJQ:1xK3cR:2EhEFYyCJzTvxjy-Q1IjnRX8b6Ug7FQN3Mq0a7XsXTA",
+    "expire_date": "2026-10-23T01:58:51.738Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "vlee6476wnm188vv8n8dyzgght0yhrq8",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGltmvf5R0nOGaLNrkwBKpHwqxN1JpBTQvpl5b9XQunTNOpep6UVdFNhiAbxothE1luI1VV81sXC2CJRiVaffrCV-lmFv5UHDfTQ8DsvUt2ZXzEFncxulvK6H-3fQ0dxttQVBCpVdgohEGG0E4LZSdgHBb2vEUN2ZUsDgW8pVEiSXMOZUGUV9vgYjQJQ:1xK2O1:wd8JtoQUgF76zMHtxC4lsSmZ1y1DGmBmKiFSpT-v6-4",
+    "expire_date": "2026-10-23T00:39:53.930Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "y4i4wqwqc5ws6wbccjwx77sc5nh8ouzt",
+  "fields": {
+    "session_data": ".eJxVjEkOwiAUQO_CWkj5QAGX7j1D8wewDmmTDivj3W2TLnT9hrfqcF36bp3L1N1FnVUNTYhioybEqD1D1iQl6wTOYcMue4jq9JsR8rMMeysPHG6j4XFYpjuZXTEHnc11lPK6HO7foMe532qO2dcgJRWCANQEcBRbySCIJVmGypbbJGhr8aFaAV8t2rBhCBJJfb72OkH1:1xK0N2:snBOW-62c_AQkyb9ByJsvAg-PX8gSJSFQJz_AzafJ1E",
+    "expire_date": "2026-10-22T22:30:44.554Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "20e0225d-c074-4ee5-af5f-acdc9042a87f",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$4X4XrF1kXbQhKJumCtwqV3$kHltlgk2YAwp88mWXJsQFtTd9zkve6TN9XPCpGHSkLE=",
+    "last_login": "2026-10-23T03:22:56.910Z",
+    "is_superuser": true,
+    "username": "greendreams_1986",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-10-22T19:07:36.979Z",
+    "email": "greendreamswm@gmail.com",
+    "full_name": "",
+    "mobile": "",
+    "role": "SA",
+    "panchayath": null,
+    "detail": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "3837a6bc-3257-426a-ae16-508a3382897e",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$NCz0oqc8B462DPCmCGC6e7$YkFeSVrvTtIYRWBaFDU/zvyaN39EqjcLBFLOPwIPikM=",
+    "last_login": "2026-10-23T04:00:35.044Z",
+    "is_superuser": false,
+    "username": "pranavdas",
+    "first_name": "Pranav",
+    "last_name": "Das",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-22T19:21:51Z",
+    "email": "pranav@gmail.com",
+    "full_name": "Pranav Das",
+    "mobile": "",
+    "role": "M",
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "detail": "",
+    "groups": [],
+    "user_permissions": [
+      21,
+      22,
+      23,
+      24,
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      5,
+      6,
+      7,
+      8,
+      13,
+      14,
+      15,
+      16,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      45,
+      46,
+      47,
+      48,
+      73,
+      74,
+      75,
+      76,
+      49,
+      50,
+      51,
+      52,
+      77,
+      78,
+      79,
+      80,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      17,
+      18,
+      19,
+      20
+    ]
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$DsQ4pM6SPrDk1OTnjPqBNO$Oz8xIHED4a6t7AS3xa4fTlm25yqa8eknVTIp3Cm2lUw=",
+    "last_login": "2026-10-23T00:01:26.587Z",
+    "is_superuser": false,
+    "username": "sureshdev",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-22T19:45:54Z",
+    "email": "suresh@gmail.com",
+    "full_name": "Suresh Dev",
+    "mobile": "9895666777",
+    "role": "A",
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "detail": "Always Good",
+    "groups": [],
+    "user_permissions": [
+      61,
+      69,
+      73,
+      74,
+      75,
+      76
+    ]
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "e46f34d7-46f2-42fe-b2f7-77a54ec78802",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$eycJkVSh9Ma5yGmkJTFPqU$CI3Vnt0qSzAXLpzrvslA0jsck170fMWyf5wtUFuLXWQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "sandhya@gmail.com",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-23T02:49:11.065Z",
+    "email": "sandhya@gmail.com",
+    "full_name": "Sandhya",
+    "mobile": "9895647788",
+    "role": "A",
+    "panchayath": null,
+    "detail": "First women Agent",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "f5057d17-baa7-4c29-bde9-8233a0c39427",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$JF5QFw0fOkHnREAxamzOF8$aqkOdGCqxMiQ/JTPiW7SAAddmvOnwQ8CSox2NDDy8Gc=",
+    "last_login": "2026-10-22T21:30:44.366Z",
+    "is_superuser": false,
+    "username": "rajkoz",
+    "first_name": "Rajeesh",
+    "last_name": "Kozhi",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-22T21:27:35Z",
+    "email": "rajeesh@gmail.com",
+    "full_name": "Rajeesh Kozhi",
+    "mobile": "",
+    "role": "M",
+    "panchayath": null,
+    "detail": "Hooy",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Df6Ch8Bf4eINOUKgLFm3Cy$ZQGgWLW+ta9Ma7Acngz2Iq6DbwrzKQrBEunRUHmP3Qw=",
+    "last_login": "2026-10-23T01:29:15.359Z",
+    "is_superuser": false,
+    "username": "Ravi",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-22T19:39:21Z",
+    "email": "ravi@gmail.com",
+    "full_name": "Ravi Kumar",
+    "mobile": "9895111222",
+    "role": "A",
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "detail": "Be Good at Work",
+    "groups": [],
+    "user_permissions": [
+      24,
+      1,
+      61,
+      69,
+      72,
+      48
+    ]
+  }
+},
+{
+  "model": "geography.panchayath",
+  "pk": "51934276-dc77-411b-92b0-1e8e843c5359",
+  "fields": {
+    "name": "Test Panchayath - 4",
+    "code": "Puthiyapa",
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "is_active": true,
+    "created_at": "2026-10-23T02:22:11.847Z"
+  }
+},
+{
+  "model": "geography.panchayath",
+  "pk": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+  "fields": {
+    "name": "Test Panchayath - 1",
+    "code": "1",
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "is_active": true,
+    "created_at": "2026-10-22T19:23:29.677Z"
+  }
+},
+{
+  "model": "geography.panchayath",
+  "pk": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+  "fields": {
+    "name": "Test Panchayath - 2",
+    "code": "2",
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "is_active": true,
+    "created_at": "2026-10-22T19:25:42.615Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+  "fields": {
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "number": 1,
+    "location_name": "Test Ward - 1",
+    "is_active": true,
+    "created_at": "2026-10-22T19:24:03.381Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "130d0afa-2ea2-4137-8fb0-b2360b7c5d38",
+  "fields": {
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "number": 3,
+    "location_name": "Test Ward - 3",
+    "is_active": true,
+    "created_at": "2026-10-22T19:25:08.524Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "7d2e2385-618c-4481-9c42-945e102bc35e",
+  "fields": {
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "number": 2,
+    "location_name": "Test Ward - 2",
+    "is_active": true,
+    "created_at": "2026-10-22T19:24:45.697Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "8882d3ad-ae00-44c0-aac7-001d9ac98f47",
+  "fields": {
+    "panchayath": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "number": 5,
+    "location_name": "Test Ward - 5",
+    "is_active": true,
+    "created_at": "2026-10-23T01:51:15.486Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "afce0780-605f-467b-927e-2480073f98bf",
+  "fields": {
+    "panchayath": "51934276-dc77-411b-92b0-1e8e843c5359",
+    "number": 10,
+    "location_name": "Palath",
+    "is_active": true,
+    "created_at": "2026-10-23T02:37:20.798Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+  "fields": {
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "number": 7,
+    "location_name": "Test Ward - 7",
+    "is_active": true,
+    "created_at": "2026-10-22T19:27:11.881Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "cbac6e9e-e567-4629-b353-3cde88a28c91",
+  "fields": {
+    "panchayath": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "number": 4,
+    "location_name": "Test Ward - 4",
+    "is_active": true,
+    "created_at": "2026-10-22T19:26:31.281Z"
+  }
+},
+{
+  "model": "geography.ward",
+  "pk": "fb4eb950-28b7-42ed-b285-4b39ed52952b",
+  "fields": {
+    "panchayath": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "number": 8,
+    "location_name": "Test Ward - 8",
+    "is_active": true,
+    "created_at": "2026-10-23T02:21:21.549Z"
+  }
+},
+{
+  "model": "operations.sequence",
+  "pk": "customer",
+  "fields": {
+    "value": 1009
+  }
+},
+{
+  "model": "operations.sequence",
+  "pk": "invoice-2026",
+  "fields": {
+    "value": 9
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "2b2d7dcd-589d-454a-baed-c84683c844c5",
+  "fields": {
+    "name": "Urine Bags",
+    "detail": "Hospital",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "586d854d-de2b-4c38-857c-1ba8fe96bc7c",
+  "fields": {
+    "name": "Industrial Waste",
+    "detail": "Construction Waste",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "605a25db-68a8-4dfc-93c8-49c279ac3f9e",
+  "fields": {
+    "name": "Sanitary Pads",
+    "detail": "Ladies",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "8452c965-c3ee-4c4f-b008-df7d3965d97f",
+  "fields": {
+    "name": "Dialysis Bags",
+    "detail": "Hospital Use",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "a0f72478-cd8a-4d0a-968f-6be145067c3a",
+  "fields": {
+    "name": "Baby Diapers",
+    "detail": "Diaper Waste Babies",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "ca7f95fb-5b7e-4542-b991-d702d250946b",
+  "fields": {
+    "name": "Surgical",
+    "detail": "Bio - Hazard",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "cd4278d2-fa0d-4bba-b408-c64f58e1de53",
+  "fields": {
+    "name": "Adult Diapers",
+    "detail": "Dolly",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "f565df74-0b3f-4477-933f-263cb07b5076",
+  "fields": {
+    "name": "Food Waste",
+    "detail": "Edible Wasste",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.category",
+  "pk": "f78ab82b-51ec-4043-a4e4-31f37ff10091",
+  "fields": {
+    "name": "Dialysis Tubes",
+    "detail": "Hospital Use Critical",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "45c17b7d-c651-49c3-ae63-6e5a5fb89585",
+  "fields": {
+    "name": "Pampers",
+    "detail": "Pampers Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "50df7929-50dd-4228-a4f3-f3dab51b298d",
+  "fields": {
+    "name": "Others",
+    "detail": "Others Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "9747f576-995d-4941-8a7d-0b69c8c2b3e5",
+  "fields": {
+    "name": "CoolPad",
+    "detail": "CoolPad Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "9a17d6e7-3c14-4480-a38c-edca09c2349c",
+  "fields": {
+    "name": "Huggies",
+    "detail": "Huggies Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "b566fda2-6d05-4abb-b37e-5535ca5572b6",
+  "fields": {
+    "name": "Teddy",
+    "detail": "Teddy Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "db68345e-1795-494d-ab8b-0988cfd960d1",
+  "fields": {
+    "name": "MamyPoko",
+    "detail": "MamyPoko Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "debf8dfb-d785-46a1-9ac3-e4b6e72739f9",
+  "fields": {
+    "name": "Fueli",
+    "detail": "Fueli Brand",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "e7b8096f-e5ff-41e6-b12c-5ece44f07e23",
+  "fields": {
+    "name": "LuvLap",
+    "detail": "LuvLap Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "ede3481e-6726-44b0-8064-28c56a0de06f",
+  "fields": {
+    "name": "Velvet",
+    "detail": "Velvet Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.brand",
+  "pk": "f2673571-68e3-401d-8f9d-cebf2a85894c",
+  "fields": {
+    "name": "Walter",
+    "detail": "Walter Company",
+    "is_active": true
+  }
+},
+{
+  "model": "operations.rate",
+  "pk": "4e2c87d2-db9d-4243-8eae-75de43f00afa",
+  "fields": {
+    "name": "Hospital Waste",
+    "detail": "Surgical",
+    "is_active": true,
+    "value": "80.00"
+  }
+},
+{
+  "model": "operations.rate",
+  "pk": "6b513a30-0a20-48f8-9f94-ee9c6593ae5b",
+  "fields": {
+    "name": "Diaper Waste Rate Per KG",
+    "detail": "Charge for Diaper",
+    "is_active": true,
+    "value": "45.00"
+  }
+},
+{
+  "model": "operations.route",
+  "pk": "25492e38-0285-4740-b3d7-ab07631b078a",
+  "fields": {
+    "name": "Test Route - 1",
+    "detail": "Whole Kottoli panchayth",
+    "is_active": true,
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "wards": [
+      "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+      "c03f6c2a-e75b-4744-96be-fe5370d25b0a"
+    ]
+  }
+},
+{
+  "model": "operations.route",
+  "pk": "53e021ac-6e2c-4e87-8600-d0073ef0400a",
+  "fields": {
+    "name": "Test Route - 4",
+    "detail": "Compleate Nadakavu Panchayath",
+    "is_active": true,
+    "agent": null,
+    "wards": [
+      "cbac6e9e-e567-4629-b353-3cde88a28c91"
+    ]
+  }
+},
+{
+  "model": "operations.route",
+  "pk": "88bc15a7-85b8-4be0-b846-39eeeb1d323f",
+  "fields": {
+    "name": "Test Route - 9",
+    "detail": "Compleate Karaparambu",
+    "is_active": true,
+    "agent": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "wards": [
+      "7d2e2385-618c-4481-9c42-945e102bc35e",
+      "130d0afa-2ea2-4137-8fb0-b2360b7c5d38"
+    ]
+  }
+},
+{
+  "model": "operations.route",
+  "pk": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+  "fields": {
+    "name": "Test Route - 3",
+    "detail": "Covers Palath Ward",
+    "is_active": true,
+    "agent": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "wards": [
+      "cbac6e9e-e567-4629-b353-3cde88a28c91"
+    ]
+  }
+},
+{
+  "model": "operations.route",
+  "pk": "f398de04-fb94-4e04-bede-d9c794747f73",
+  "fields": {
+    "name": "Test Route - 5",
+    "detail": "Compleate Nadakavu and Eranjipalam",
+    "is_active": true,
+    "agent": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "wards": [
+      "130d0afa-2ea2-4137-8fb0-b2360b7c5d38",
+      "cbac6e9e-e567-4629-b353-3cde88a28c91"
+    ]
+  }
+},
+{
+  "model": "operations.settings",
+  "pk": 5,
+  "fields": {
+    "cgst": "9.00",
+    "sgst": "9.00",
+    "rate": "100.00",
+    "distance": 100
+  }
+},
+{
+  "model": "operations.customer",
+  "pk": "GD-1001",
+  "fields": {
+    "name": "Ramu",
+    "mobile": "9895222111",
+    "alternate": "",
+    "house": "Hayath",
+    "address": "Puthiyara",
+    "district": "Kozhikode",
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "ward": "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+    "route": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "type": "Bulk",
+    "frequency": "Weekly",
+    "status": "Active",
+    "registered": "2026-10-23",
+    "qr": "GD-QR-84F452E663794784",
+    "latitude": 11.252064801306727,
+    "longitude": 75.79234974724673,
+    "remarks": "Kool",
+    "created_by": "3837a6bc-3257-426a-ae16-508a3382897e"
+  }
+},
+{
+  "model": "operations.customer",
+  "pk": "GD-1002",
+  "fields": {
+    "name": "Rajeesh",
+    "mobile": "9895444333",
+    "alternate": "",
+    "house": "Palliyil",
+    "address": "Nadakavu",
+    "district": "Kozhikode",
+    "panchayath": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "ward": "cbac6e9e-e567-4629-b353-3cde88a28c91",
+    "route": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+    "type": "Bulk",
+    "frequency": "Other",
+    "status": "Active",
+    "registered": "2026-10-23",
+    "qr": "GD-QR-AA08D517661246B5",
+    "latitude": 11.270410912126854,
+    "longitude": 75.77552199126184,
+    "remarks": "Very cool",
+    "created_by": "3837a6bc-3257-426a-ae16-508a3382897e"
+  }
+},
+{
+  "model": "operations.customer",
+  "pk": "GD-1003",
+  "fields": {
+    "name": "Ragu",
+    "mobile": "9895676778",
+    "alternate": "",
+    "house": "Manzil",
+    "address": "Pujapura",
+    "district": "Kozhikode",
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "ward": "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+    "route": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "type": "Bulk",
+    "frequency": "Weekly",
+    "status": "Active",
+    "registered": "2026-10-23",
+    "qr": "GD-QR-5F194BF2F5C543EA",
+    "latitude": 11.278364334131739,
+    "longitude": 75.78399349481944,
+    "remarks": "Yes",
+    "created_by": "f75e8663-97e2-41b4-a8d6-f858ec49dd13"
+  }
+},
+{
+  "model": "operations.customer",
+  "pk": "GD-1004",
+  "fields": {
+    "name": "Sidhu",
+    "mobile": "9895435261",
+    "alternate": "",
+    "house": "Mannath",
+    "address": "Pottammal",
+    "district": "Kozhikode",
+    "panchayath": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "ward": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "route": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "type": "Institutional",
+    "frequency": "Weekly",
+    "status": "Active",
+    "registered": "2026-10-23",
+    "qr": "GD-QR-DFCA3D14848D431D",
+    "latitude": 11.259366872746531,
+    "longitude": 75.80709686138306,
+    "remarks": "Kooy",
+    "created_by": "f75e8663-97e2-41b4-a8d6-f858ec49dd13"
+  }
+},
+{
+  "model": "operations.customer",
+  "pk": "GD-1006",
+  "fields": {
+    "name": "Manas",
+    "mobile": "9895111222",
+    "alternate": "",
+    "house": "Manas - Villa",
+    "address": "Kuthiravattom",
+    "district": "Kozhikode",
+    "panchayath": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "ward": "cbac6e9e-e567-4629-b353-3cde88a28c91",
+    "route": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+    "type": "Bulk",
+    "frequency": "Weekly",
+    "status": "Active",
+    "registered": "2026-10-23",
+    "qr": "GD-QR-FA388503B6F2430A",
+    "latitude": 11.268037152048068,
+    "longitude": 75.77663740786939,
+    "remarks": "Hello",
+    "created_by": "3837a6bc-3257-426a-ae16-508a3382897e"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00001",
+  "fields": {
+    "client_id": "221ebfbc-c2bb-4b94-83c6-7c7e0e54bade",
+    "customer": "GD-1001",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "ward_name": "Ward 06",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T00:24:14.378Z",
+    "gross": "220.00",
+    "cgst": "19.80",
+    "sgst": "19.80",
+    "net": "259.60",
+    "cgst_rate": "9.00",
+    "sgst_rate": "9.00",
+    "paid_at_pickup": "250.00",
+    "method": "UPI",
+    "reference": "RF-4563782",
+    "created_at": "2026-10-23T00:24:14.500Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00002",
+  "fields": {
+    "client_id": "c4d1a314-d65a-4b2c-84fa-34e50efdb332",
+    "customer": "GD-1001",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "ward_name": "Ward 06",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T01:30:32.175Z",
+    "gross": "500.00",
+    "cgst": "50.00",
+    "sgst": "50.00",
+    "net": "600.00",
+    "cgst_rate": "10.00",
+    "sgst_rate": "10.00",
+    "paid_at_pickup": "550.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T01:30:32.282Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00003",
+  "fields": {
+    "client_id": "794e4b5e-5907-448c-9c07-91e4cdd011c4",
+    "customer": "GD-1003",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+    "ward_name": "Ward 01",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T01:35:36.608Z",
+    "gross": "100.00",
+    "cgst": "9.00",
+    "sgst": "9.00",
+    "net": "118.00",
+    "cgst_rate": "9.00",
+    "sgst_rate": "9.00",
+    "paid_at_pickup": "80.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T01:35:36.665Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00004",
+  "fields": {
+    "client_id": "82d0cf8d-7363-4d9e-8698-d1f54d882466",
+    "customer": "GD-1003",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "0ea8dc17-a9fc-454f-ba4f-60ff1294ddc8",
+    "ward_name": "Ward 01",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T01:39:05.663Z",
+    "gross": "1000.00",
+    "cgst": "90.00",
+    "sgst": "90.00",
+    "net": "1180.00",
+    "cgst_rate": "9.00",
+    "sgst_rate": "9.00",
+    "paid_at_pickup": "900.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T01:39:05.750Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00005",
+  "fields": {
+    "client_id": "100a3b9d-15cb-473f-8efe-c13ee3b88adc",
+    "customer": "GD-1006",
+    "agent": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "agent_name": "Suresh Dev",
+    "panchayath_id_snap": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "panchayath_name": "Test Panchayath - 2",
+    "ward_id_snap": "cbac6e9e-e567-4629-b353-3cde88a28c91",
+    "ward_name": "Ward 04",
+    "route_id_snap": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+    "route_name": "Test Route - 3",
+    "date": "2026-10-23T03:26:26.562Z",
+    "gross": "600.00",
+    "cgst": "60.00",
+    "sgst": "60.00",
+    "net": "720.00",
+    "cgst_rate": "10.00",
+    "sgst_rate": "10.00",
+    "paid_at_pickup": "500.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T03:26:26.649Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00006",
+  "fields": {
+    "client_id": "0f1d3e5c-ccb3-466e-adb8-012c38dcad57",
+    "customer": "GD-1004",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "ward_name": "Ward 07",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T03:29:49.762Z",
+    "gross": "1200.00",
+    "cgst": "60.00",
+    "sgst": "60.00",
+    "net": "1320.00",
+    "cgst_rate": "5.00",
+    "sgst_rate": "5.00",
+    "paid_at_pickup": "1000.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T03:29:49.824Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00007",
+  "fields": {
+    "client_id": "4f7126e4-e14b-45af-bbc6-bc9ee8a267bd",
+    "customer": "GD-1002",
+    "agent": "8d39149d-73cd-4a22-bbf1-5f9bdbd7a3a2",
+    "agent_name": "Suresh Dev",
+    "panchayath_id_snap": "e34c5737-76bf-4060-92ea-ea7b9277f396",
+    "panchayath_name": "Test Panchayath - 2",
+    "ward_id_snap": "cbac6e9e-e567-4629-b353-3cde88a28c91",
+    "ward_name": "Ward 04",
+    "route_id_snap": "91d4695e-b681-4b6d-89ac-9e891eb17178",
+    "route_name": "Test Route - 3",
+    "date": "2026-10-23T03:32:05.513Z",
+    "gross": "6000.00",
+    "cgst": "720.00",
+    "sgst": "720.00",
+    "net": "7440.00",
+    "cgst_rate": "12.00",
+    "sgst_rate": "12.00",
+    "paid_at_pickup": "7000.00",
+    "method": "UPI",
+    "reference": "REF-12345354",
+    "created_at": "2026-10-23T03:32:05.576Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00008",
+  "fields": {
+    "client_id": "cf04ffe0-5fc9-4e96-bc51-46f070f7b65e",
+    "customer": "GD-1004",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "ward_name": "Ward 07",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T03:34:25.394Z",
+    "gross": "450.00",
+    "cgst": "40.50",
+    "sgst": "40.50",
+    "net": "531.00",
+    "cgst_rate": "9.00",
+    "sgst_rate": "9.00",
+    "paid_at_pickup": "450.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T03:34:25.485Z"
+  }
+},
+{
+  "model": "operations.collection",
+  "pk": "GD-INV-2026-00009",
+  "fields": {
+    "client_id": "40368571-0afb-4988-aa9e-60544d259994",
+    "customer": "GD-1004",
+    "agent": "f75e8663-97e2-41b4-a8d6-f858ec49dd13",
+    "agent_name": "Ravi Kumar",
+    "panchayath_id_snap": "b577d859-5f18-4b8c-917f-ad4e6d61f44b",
+    "panchayath_name": "Test Panchayath - 1",
+    "ward_id_snap": "c03f6c2a-e75b-4744-96be-fe5370d25b0a",
+    "ward_name": "Ward 07",
+    "route_id_snap": "25492e38-0285-4740-b3d7-ab07631b078a",
+    "route_name": "Test Route - 1",
+    "date": "2026-10-23T03:55:58.168Z",
+    "gross": "800.00",
+    "cgst": "72.00",
+    "sgst": "72.00",
+    "net": "944.00",
+    "cgst_rate": "9.00",
+    "sgst_rate": "9.00",
+    "paid_at_pickup": "900.00",
+    "method": "Cash",
+    "reference": "",
+    "created_at": "2026-10-23T03:55:58.228Z"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 1,
+  "fields": {
+    "collection": "GD-INV-2026-00001",
+    "category": "Adult Diapers",
+    "brand": "Others",
+    "weight": "4.000",
+    "rate": "55.00",
+    "amount": "220.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 2,
+  "fields": {
+    "collection": "GD-INV-2026-00002",
+    "category": "Baby Diapers",
+    "brand": "MamyPoko",
+    "weight": "10.000",
+    "rate": "50.00",
+    "amount": "500.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 3,
+  "fields": {
+    "collection": "GD-INV-2026-00003",
+    "category": "Adult Diapers",
+    "brand": "Others",
+    "weight": "2.000",
+    "rate": "50.00",
+    "amount": "100.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 4,
+  "fields": {
+    "collection": "GD-INV-2026-00004",
+    "category": "Sanitary Pads",
+    "brand": "LuvLap",
+    "weight": "20.000",
+    "rate": "50.00",
+    "amount": "1000.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 5,
+  "fields": {
+    "collection": "GD-INV-2026-00005",
+    "category": "Baby Diapers",
+    "brand": "MamyPoko",
+    "weight": "10.000",
+    "rate": "60.00",
+    "amount": "600.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 6,
+  "fields": {
+    "collection": "GD-INV-2026-00006",
+    "category": "Adult Diapers",
+    "brand": "Others",
+    "weight": "20.000",
+    "rate": "60.00",
+    "amount": "1200.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 7,
+  "fields": {
+    "collection": "GD-INV-2026-00007",
+    "category": "Industrial Waste",
+    "brand": "Others",
+    "weight": "100.000",
+    "rate": "60.00",
+    "amount": "6000.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 8,
+  "fields": {
+    "collection": "GD-INV-2026-00008",
+    "category": "Adult Diapers",
+    "brand": "Others",
+    "weight": "10.000",
+    "rate": "45.00",
+    "amount": "450.00"
+  }
+},
+{
+  "model": "operations.collectionline",
+  "pk": 9,
+  "fields": {
+    "collection": "GD-INV-2026-00009",
+    "category": "Food Waste",
+    "brand": "Others",
+    "weight": "10.000",
+    "rate": "80.00",
+    "amount": "800.00"
+  }
+},
+{
+  "model": "operations.payment",
+  "pk": "30759b0f-3847-4de6-af8a-a64780eb87a0",
+  "fields": {
+    "customer": "GD-1003",
+    "collection": "GD-INV-2026-00004",
+    "amount": "100.00",
+    "method": "Cash",
+    "reference": "",
+    "date": "2026-10-23T02:22:40.237Z",
+    "recorded_by": "3837a6bc-3257-426a-ae16-508a3382897e"
+  }
+},
+{
+  "model": "operations.payment",
+  "pk": "566791ef-cc0c-4918-8d90-f2203e8e1a63",
+  "fields": {
+    "customer": "GD-1006",
+    "collection": "GD-INV-2026-00005",
+    "amount": "100.00",
+    "method": "Cash",
+    "reference": "",
+    "date": "2026-10-23T03:26:50.157Z",
+    "recorded_by": "20e0225d-c074-4ee5-af5f-acdc9042a87f"
+  }
+},
+{
+  "model": "operations.payment",
+  "pk": "5ad49dd0-b2ab-49b0-bac4-2b42b94fbe03",
+  "fields": {
+    "customer": "GD-1003",
+    "collection": "GD-INV-2026-00004",
+    "amount": "100.00",
+    "method": "Cash",
+    "reference": "",
+    "date": "2026-10-23T03:21:27.256Z",
+    "recorded_by": "3837a6bc-3257-426a-ae16-508a3382897e"
+  }
+},
+{
+  "model": "operations.payment",
+  "pk": "9d556a84-56ab-4657-824d-22e6323d40b6",
+  "fields": {
+    "customer": "GD-1001",
+    "collection": "GD-INV-2026-00002",
+    "amount": "10.00",
+    "method": "Cash",
+    "reference": "",
+    "date": "2026-10-23T01:31:51.045Z",
+    "recorded_by": "f75e8663-97e2-41b4-a8d6-f858ec49dd13"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 1,
+  "fields": {
+    "date": "2026-10-22T21:13:12.425Z",
+    "action": "Registered customer GD-1001",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 2,
+  "fields": {
+    "date": "2026-10-22T21:15:56.565Z",
+    "action": "Registered customer GD-1002",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 3,
+  "fields": {
+    "date": "2026-10-22T23:55:47.821Z",
+    "action": "Saved route Test Route - 1",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 4,
+  "fields": {
+    "date": "2026-10-22T23:56:10.342Z",
+    "action": "Saved route Test Route - 3",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 5,
+  "fields": {
+    "date": "2026-10-22T23:57:27.816Z",
+    "action": "Saved route Test Route - 4",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 6,
+  "fields": {
+    "date": "2026-10-23T00:00:43.016Z",
+    "action": "Saved route Test Route - 5",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 7,
+  "fields": {
+    "date": "2026-10-23T00:05:11.897Z",
+    "action": "Registered customer GD-1003",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 8,
+  "fields": {
+    "date": "2026-10-23T00:24:14.611Z",
+    "action": "Recorded collection GD-INV-2026-00001 for GD-1001 (₹259.60)",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 9,
+  "fields": {
+    "date": "2026-10-23T01:30:32.284Z",
+    "action": "Recorded collection GD-INV-2026-00002 for GD-1001 (₹600.00)",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 10,
+  "fields": {
+    "date": "2026-10-23T01:31:51.145Z",
+    "action": "Recorded Cash payment ₹10.00 against GD-INV-2026-00002",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 11,
+  "fields": {
+    "date": "2026-10-23T01:35:36.667Z",
+    "action": "Recorded collection GD-INV-2026-00003 for GD-1003 (₹118.00)",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 12,
+  "fields": {
+    "date": "2026-10-23T01:39:05.751Z",
+    "action": "Recorded collection GD-INV-2026-00004 for GD-1003 (₹1180.00)",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 13,
+  "fields": {
+    "date": "2026-10-23T01:40:46.452Z",
+    "action": "Registered customer GD-1004",
+    "actor": "Ravi Kumar"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 14,
+  "fields": {
+    "date": "2026-10-23T02:08:51.797Z",
+    "action": "Updated rate Diaper Waste Rate Per KG",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 15,
+  "fields": {
+    "date": "2026-10-23T02:10:32.372Z",
+    "action": "Created rate Hospital Waste",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 16,
+  "fields": {
+    "date": "2026-10-23T02:12:06.615Z",
+    "action": "Updated rate Hospital Waste",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 17,
+  "fields": {
+    "date": "2026-10-23T02:13:55.468Z",
+    "action": "Updated rate Hospital Waste",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 18,
+  "fields": {
+    "date": "2026-10-23T02:20:50.610Z",
+    "action": "Saved route Test Route - 9",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 19,
+  "fields": {
+    "date": "2026-10-23T02:22:40.265Z",
+    "action": "Recorded Cash payment ₹100.00 against GD-INV-2026-00004",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 20,
+  "fields": {
+    "date": "2026-10-23T02:22:55.543Z",
+    "action": "Registered customer GD-1005",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 21,
+  "fields": {
+    "date": "2026-10-23T02:25:00.984Z",
+    "action": "Registered customer GD-1006",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 22,
+  "fields": {
+    "date": "2026-10-23T02:33:52.213Z",
+    "action": "Created brand Velvet",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 23,
+  "fields": {
+    "date": "2026-10-23T02:34:21.313Z",
+    "action": "Created category Food Waste",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 24,
+  "fields": {
+    "date": "2026-10-23T02:38:35.045Z",
+    "action": "Updated rate Hospital Waste",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 25,
+  "fields": {
+    "date": "2026-10-23T02:38:39.541Z",
+    "action": "Updated rate Hospital Waste",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 26,
+  "fields": {
+    "date": "2026-10-23T02:39:19.863Z",
+    "action": "Created brand Fueli",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 27,
+  "fields": {
+    "date": "2026-10-23T02:40:03.550Z",
+    "action": "Created category Surgical",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 28,
+  "fields": {
+    "date": "2026-10-23T02:49:12.619Z",
+    "action": "Created agent Sandhya",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 29,
+  "fields": {
+    "date": "2026-10-23T02:54:21.387Z",
+    "action": "Registered customer GD-1007",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 30,
+  "fields": {
+    "date": "2026-10-23T02:55:27.196Z",
+    "action": "Registered customer GD-1008",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 31,
+  "fields": {
+    "date": "2026-10-23T02:56:15.350Z",
+    "action": "Registered customer GD-1009",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 32,
+  "fields": {
+    "date": "2026-10-23T03:10:17.078Z",
+    "action": "Updated customer GD-1001",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 33,
+  "fields": {
+    "date": "2026-10-23T03:13:26.385Z",
+    "action": "Updated customer GD-1006",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 34,
+  "fields": {
+    "date": "2026-10-23T03:13:50.507Z",
+    "action": "Updated customer GD-1006",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 35,
+  "fields": {
+    "date": "2026-10-23T03:15:19.062Z",
+    "action": "Updated customer GD-1001",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 36,
+  "fields": {
+    "date": "2026-10-23T03:15:47.594Z",
+    "action": "Updated customer GD-1001",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 37,
+  "fields": {
+    "date": "2026-10-23T03:17:37.470Z",
+    "action": "Updated customer GD-1001",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 38,
+  "fields": {
+    "date": "2026-10-23T03:17:54.037Z",
+    "action": "Updated customer GD-1001",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 39,
+  "fields": {
+    "date": "2026-10-23T03:19:01.153Z",
+    "action": "Created brand CoolPad",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 40,
+  "fields": {
+    "date": "2026-10-23T03:20:02.242Z",
+    "action": "Created category Industrial Waste",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 41,
+  "fields": {
+    "date": "2026-10-23T03:21:27.288Z",
+    "action": "Recorded Cash payment ₹100.00 against GD-INV-2026-00004",
+    "actor": "Pranav Das"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 42,
+  "fields": {
+    "date": "2026-10-23T03:24:59.070Z",
+    "action": "Updated tax/rate settings",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 43,
+  "fields": {
+    "date": "2026-10-23T03:26:26.651Z",
+    "action": "Recorded collection GD-INV-2026-00005 for GD-1006 (₹720.00)",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 44,
+  "fields": {
+    "date": "2026-10-23T03:26:50.238Z",
+    "action": "Recorded Cash payment ₹100.00 against GD-INV-2026-00005",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 45,
+  "fields": {
+    "date": "2026-10-23T03:28:44.787Z",
+    "action": "Updated tax/rate settings",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 46,
+  "fields": {
+    "date": "2026-10-23T03:29:49.825Z",
+    "action": "Recorded collection GD-INV-2026-00006 for GD-1004 (₹1320.00)",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 47,
+  "fields": {
+    "date": "2026-10-23T03:30:34.408Z",
+    "action": "Updated tax/rate settings",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 48,
+  "fields": {
+    "date": "2026-10-23T03:32:05.578Z",
+    "action": "Recorded collection GD-INV-2026-00007 for GD-1002 (₹7440.00)",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 49,
+  "fields": {
+    "date": "2026-10-23T03:33:12.056Z",
+    "action": "Updated tax/rate settings",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 50,
+  "fields": {
+    "date": "2026-10-23T03:33:32.138Z",
+    "action": "Updated rate Diaper Waste Rate Per KG",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 51,
+  "fields": {
+    "date": "2026-10-23T03:34:25.487Z",
+    "action": "Recorded collection GD-INV-2026-00008 for GD-1004 (₹531.00)",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 52,
+  "fields": {
+    "date": "2026-10-23T03:55:17.514Z",
+    "action": "Updated rate Hospital Waste",
+    "actor": "greendreams_1986"
+  }
+},
+{
+  "model": "operations.auditlog",
+  "pk": 53,
+  "fields": {
+    "date": "2026-10-23T03:55:58.232Z",
+    "action": "Recorded collection GD-INV-2026-00009 for GD-1004 (₹944.00)",
+    "actor": "greendreams_1986"
+  }
+}
+]

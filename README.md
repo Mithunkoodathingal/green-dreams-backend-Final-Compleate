@@ -69,3 +69,23 @@ Accounts with an unknown role are refused. Roles can't be changed through ordina
 - Offline collections may be back-dated up to 7 days.
 - Collections keep the Panchayath, ward, route and agent from the day of pickup, so later reassignment doesn't rewrite history.
 - Invoices and payments are read-only in the admin. Corrections need a cancellation workflow, which isn't built yet.
+
+
+=================================================================
+    # Green Dreams: Super Admin-only geography editing
+================================================================= 
+
+
+Based on backend revision 84fd1c3a916498fc92f5c4f7e15c57ec8069a2b4.
+
+## Install
+1. Back up your existing geography/views.py. Compare if your local version has additional changes.
+2. Copy geography/views.py and geography/test_editing.py into the matching paths in your Django repository.
+3. Run: python manage.py test geography.test_editing
+4. Restart Django. Update your local frontend from this Lovable project and hard-refresh the browser.
+
+No schema migration or URL change is required: the existing router already exposes PATCH /api/panchayaths/<uuid>/ and PATCH /api/wards/<uuid>/.
+
+The new permission uses the existing SuperAdminOnly (application role SA), not the Django is_superuser flag. Both PUT and PATCH are restricted. Read/create permissions are unchanged. Ward moves are blocked when customers or routes reference the ward; unused wards can move to an active Panchayath. Serializer validation retains unique ward numbers within each Panchayath. IDs and invoice/collection snapshots are preserved.
+
+Verified in an isolated checkout: 11 Django geography tests passed. This package does not include or alter the earlier tax-settings changes. The user's LAN server has not been modified.

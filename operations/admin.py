@@ -16,6 +16,9 @@ class RouteAdmin(admin.ModelAdmin):
 class SettingsAdmin(admin.ModelAdmin):
     list_display = ("cgst", "sgst", "rate", "distance")
 
+    def has_add_permission(self, request):
+        return super().has_add_permission(request) and not Settings.objects.exists()
+
 
 @admin.register(Customer)
 class CustomerAdmin(admin.ModelAdmin):
