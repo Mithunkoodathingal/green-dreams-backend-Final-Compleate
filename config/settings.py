@@ -132,15 +132,23 @@ SESSION_COOKIE_AGE = int(env("SESSION_COOKIE_AGE", "3600"))
 SESSION_COOKIE_HTTPONLY = True
 CSRF_COOKIE_HTTPONLY = False
 # Cross-site frontends (different domain than the API) need SameSite=None + Secure over HTTPS.
-SESSION_COOKIE_SAMESITE = env("COOKIE_SAMESITE", "Lax")
-CSRF_COOKIE_SAMESITE = env("COOKIE_SAMESITE", "Lax")
-SESSION_COOKIE_SECURE = env_bool("COOKIE_SECURE", not DEBUG)
-CSRF_COOKIE_SECURE = env_bool("COOKIE_SECURE", not DEBUG)
-CSRF_TRUSTED_ORIGINS = env_list("CSRF_TRUSTED_ORIGINS", "http://greendreamswm.com")
+# SESSION_COOKIE_SAMESITE = env("COOKIE_SAMESITE", "Lax")
+# CSRF_COOKIE_SAMESITE = env("COOKIE_SAMESITE", "Lax")
+# SESSION_COOKIE_SECURE = env_bool("COOKIE_SECURE", not DEBUG)
+# CSRF_COOKIE_SECURE = env_bool("COOKIE_SECURE", not DEBUG)
+CSRF_TRUSTED_ORIGINS = env_list("CSRF_TRUSTED_ORIGINS", "http://www.greendreamswm.com")
+
+CSRF_COOKIE_DOMAIN = ".greendreamswm.com"
+CSRF_COOKIE_SECURE = True
+CSRF_COOKIE_SAMESITE = "Lax"
+
+SESSION_COOKIE_DOMAIN = ".greendreamswm.com"
+SESSION_COOKIE_SECURE = True
+SESSION_COOKIE_SAMESITE = "Lax"
 
 
 
-CORS_ALLOWED_ORIGINS = env_list("CORS_ALLOWED_ORIGINS", "http://greendreamswm.com")
+CORS_ALLOWED_ORIGINS = env_list("CORS_ALLOWED_ORIGINS", "http://wwww.greendreamswm.com")
 CORS_ALLOW_CREDENTIALS = True
 from corsheaders.defaults import default_headers  # noqa: E402
 CORS_ALLOW_HEADERS = (*default_headers, "idempotency-key")
