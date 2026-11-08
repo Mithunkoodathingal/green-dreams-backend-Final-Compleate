@@ -5,6 +5,7 @@ All deployment-specific values come from environment variables (see .env.example
 
 import os
 from pathlib import Path
+import dj_database_url
 from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -31,7 +32,7 @@ SECRET_KEY = env("DJANGO_SECRET_KEY") or ("dev-only-insecure-key" if DEBUG else 
 if not SECRET_KEY:
     raise RuntimeError("DJANGO_SECRET_KEY must be set when DJANGO_DEBUG is false.")
 
-ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "127.0.0.1,localhost")
+ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "127.0.0.1,localhost,api.greendreamswm.com")
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -71,19 +72,28 @@ TEMPLATES = [{
 }]
 WSGI_APPLICATION = "config.wsgi.application"
 
+
+DATABASES = {
+    "default": dj_database_url.config(
+        default=os.getenv("DATABASE_URL"),
+        conn_max_age=0,
+        ssl_require=True,
+    )
+}
+
 # PostgreSQL when POSTGRES_DB is set, otherwise SQLite for local development.
-if env("POSTGRES_DB"):
-    DATABASES = {"default": {
-        "ENGINE": "django.db.backends.postgresql",
-        "NAME": env("POSTGRES_DB"),
-        "USER": env("POSTGRES_USER", "postgres"),
-        "PASSWORD": env("POSTGRES_PASSWORD", ""),
-        "HOST": env("POSTGRES_HOST", "127.0.0.1"),
-        "PORT": env("POSTGRES_PORT", "5432"),
-        "CONN_MAX_AGE": 60,
-    }}
-else:
-    DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3", "NAME": BASE_DIR / "db.sqlite3"}}
+# if env("POSTGRES_DB"):
+#     DATABASES = {"default": {
+#         "ENGINE": "django.db.backends.postgresql",
+#         "NAME": env("POSTGRES_DB"),
+#         "USER": env("POSTGRES_USER", "postgres"),
+#         "PASSWORD": env("POSTGRES_PASSWORD", ""),
+#         "HOST": env("POSTGRES_HOST", "127.0.0.1"),
+#         "PORT": env("POSTGRES_PORT", "5432"),
+#         "CONN_MAX_AGE": 60,
+#     }}
+# else:
+#     DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3", "NAME": BASE_DIR / "db.sqlite3"}}
 
 AUTH_USER_MODEL = "accounts.User"
 AUTH_PASSWORD_VALIDATORS = [
@@ -112,11 +122,11 @@ SESSION_COOKIE_SAMESITE = env("COOKIE_SAMESITE", "Lax")
 CSRF_COOKIE_SAMESITE = env("COOKIE_SAMESITE", "Lax")
 SESSION_COOKIE_SECURE = env_bool("COOKIE_SECURE", not DEBUG)
 CSRF_COOKIE_SECURE = env_bool("COOKIE_SECURE", not DEBUG)
-CSRF_TRUSTED_ORIGINS = env_list("CSRF_TRUSTED_ORIGINS", "http://localhost:8080")
+CSRF_TRUSTED_ORIGINS = env_list("CSRF_TRUSTED_ORIGINS", "http://greendreamswm.com")
 
 
 
-CORS_ALLOWED_ORIGINS = env_list("CORS_ALLOWED_ORIGINS", "http://localhost:8080")
+CORS_ALLOWED_ORIGINS = env_list("CORS_ALLOWED_ORIGINS", "http://greendreamswm.com")
 CORS_ALLOW_CREDENTIALS = True
 from corsheaders.defaults import default_headers  # noqa: E402
 CORS_ALLOW_HEADERS = (*default_headers, "idempotency-key")
